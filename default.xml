@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LMS (Moodle + CodeRunner) workspace.
+    repo init -u git@github.com:ftulabs/lms_manifest -b lms-4.4 && repo sync
+  Repo names mirror their paths: cicd/moodle/site -> lms_cicd_moodle_site.
+  Branches: lms-4.4 is production, lms-4.4-staging is staging.
+-->
+<manifest>
+  <remote name="ftulabs" fetch="ssh://git@github.com/ftulabs" />
+  <default remote="ftulabs" revision="lms-4.4" sync-j="4" />
+
+  <project path="cicd/moodle/coderunner" name="lms_cicd_moodle_coderunner" />
+  <project path="cicd/moodle/site"       name="lms_cicd_moodle_site" />
+
+  <project path="source/moodle"     name="lms_source_moodle" clone-depth="1" />
+  <project path="source/jobeinabox" name="lms_source_jobeinabox" />
+
+  <!-- features: none yet
+  <project path="cicd/features/NAME"   name="lms_cicd_features_NAME" />
+  <project path="source/features/NAME" name="lms_source_features_NAME" />
+  -->
+</manifest>
