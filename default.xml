@@ -15,8 +15,6 @@
   <project path="source/moodle"     name="lms_source_moodle" clone-depth="1" />
   <project path="source/jobeinabox" name="lms_source_jobeinabox" />
 
-  <!-- features: none yet
-  <project path="cicd/features/NAME"   name="lms_cicd_features_NAME" />
-  <project path="source/features/NAME" name="lms_source_features_NAME" />
-  -->
+  <project path="cicd/features/llmimport"   name="lms_cicd_features_llmimport" />
+  <project path="source/features/llmimport" name="lms_source_features_llmimport" />
 </manifest>
